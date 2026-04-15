@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Federated Learning</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>Blockchain-Secured Federated Learning Dashboard</h1>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Client Update Norms</h3>
+        <ul id="clients"></ul>
+    </div>
+
+    <div class="card">
+    <h3>Global Model Weights</h3>
+    <canvas id="weightsChart"></canvas>
+</div>
+
+
+    <div class="card">
+        <h3>Blockchain Status</h3>
+        <p>Blocks: <b id="blocks">0</b></p>
+        <small id="hash"></small>
+    </div>
+
+</div>
+
+<div class="chart-card">
+    <h3>Poisoned vs Clean Accuracy Comparison</h3>
+    <canvas id="accChart"></canvas>
+</div>
+
+<button onclick="runFL()">Run Next Federated Round</button>
+
+<script src="{{ url_for('static', filename='js/chart.js') }}"></script>
+
+</body>
+</html>
